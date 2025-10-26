@@ -1,0 +1,36 @@
+{
+  "name": "@puraty/signal-store",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test:local": "node --loader ts-node/esm test.ts"
+  },
+  "keywords": [
+    "signal",
+    "reactive",
+    "state-management",
+    "proxy",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A minimalist, type-safe signal library using proxies for reactive state management.",
+  "devDependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "type": "module",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+  "type": "git",
+  "url": "git+https://github.com/puraty/signal-store.git"
+  }
+}
